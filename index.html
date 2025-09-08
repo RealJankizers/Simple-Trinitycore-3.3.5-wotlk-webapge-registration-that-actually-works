@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Register an Account</h2>
+        <form action="register.php" method="POST">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+
+            <input type="submit" value="Register">
+        </form>
+
+        <!-- Realm list info -->
+        <div class="realmlist-info">
+            <p><strong>Important:</strong> After registering, make sure to set your realmlist to <strong>YOUR REALMLIST</strong> in your WoW client to connect to our server.</p>
+        </div>
+    </div>
+
+    <!-- Disclaimer at the bottom -->
+    <footer>
+        <p>&copy; 2025 Draconic. This is a fan-made private server and is not affiliated with Blizzard Entertainment in any way. All trademarks and copyrights are the property of their respective owners.</p>
+    </footer>
+</body>
+</html>
